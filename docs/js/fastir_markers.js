@@ -15,7 +15,12 @@ async function loadData() {
 
         const info = pricesData.find(p => p.id === cords.id);
 
+        if (info === undefined) {
+            console.warn("missing station:", cords.id);
+            continue
+        }
         addMarker(info, coordinates);
+        console.log(info)
     }
 }
 loadData();
@@ -35,14 +40,14 @@ function addMarker(info, coordinates) {
     const markerGas = L.marker(coordinates, { icon })
         .bindPopup(`
             <strong>${info.station} - ${info.address}</strong><br>
-            <strong>Bensín: ${info.bensin_price || "N/A"}, Dísel: ${info.disel_price || "N/A"}</strong><br>
+            <strong>Bensín: ${info.bensinPrice || "N/A"}, Dísel: ${info.dieselPrice || "N/A"}</strong><br>
             <a href="${link}"target="_blank">Vefsíða</a><br>
             <strong>Símanúmer: ${phone}</strong>
         `)
         .addTo(layer);
         layer.addTo(map)
 
-        markerGas.on("click", function(e) {
+        markerGas.on("click", function() {
             const pos = markerGas.getLatLng();
             map.setView(pos)
         })

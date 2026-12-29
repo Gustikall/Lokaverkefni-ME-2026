@@ -2,1149 +2,1702 @@
     {
         "station": "Orkan",
         "address": "Bústaðavegur",
-        "bensin_price": "241.00",
-        "disel_price": "305.00",
+        "bensinPrice": "232.00",
+        "dieselPrice": null,
         "id": "OrkanBústaðavegur"
     },
     {
         "station": "Orkan",
         "address": "Dalvegur",
-        "bensin_price": "241.00",
-        "disel_price": "305.00",
+        "bensinPrice": "232.00",
+        "dieselPrice": null,
         "id": "OrkanDalvegur"
     },
     {
         "station": "Orkan",
         "address": "Einhella",
-        "bensin_price": "241.00",
-        "disel_price": "305.00",
+        "bensinPrice": "232.00",
+        "dieselPrice": null,
         "id": "OrkanEinhella"
     },
     {
         "station": "Orkan",
         "address": "Kleppsvegur",
-        "bensin_price": "241.00",
-        "disel_price": "305.00",
+        "bensinPrice": "232.00",
+        "dieselPrice": null,
         "id": "OrkanKleppsvegur"
     },
     {
         "station": "Orkan",
         "address": "Reykjavíkurvegur",
-        "bensin_price": "241.00",
-        "disel_price": "305.00",
+        "bensinPrice": "232.00",
+        "dieselPrice": null,
         "id": "OrkanReykjavíkurvegur"
     },
     {
         "station": "Orkan",
         "address": "Salavegur",
-        "bensin_price": "241.00",
-        "disel_price": "305.00",
+        "bensinPrice": "232.00",
+        "dieselPrice": null,
         "id": "OrkanSalavegur"
     },
     {
         "station": "Orkan",
         "address": "Skógarhlíð",
-        "bensin_price": "241.00",
-        "disel_price": "305.00",
+        "bensinPrice": "232.00",
+        "dieselPrice": null,
         "id": "OrkanSkógarhlíð"
     },
     {
         "station": "Orkan",
         "address": "Suðurfell",
-        "bensin_price": "241.00",
-        "disel_price": "305.00",
+        "bensinPrice": "232.00",
+        "dieselPrice": null,
         "id": "OrkanSuðurfell"
     },
     {
         "station": "Atlantsolía",
         "address": "Búðarkór",
-        "bensin_price": "241.10",
-        "disel_price": "305.10",
+        "bensinPrice": "232.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaBúðarkór"
     },
     {
         "station": "Atlantsolía",
         "address": "Kaplakriki",
-        "bensin_price": "241.10",
-        "disel_price": "305.10",
+        "bensinPrice": "232.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaKaplakriki"
     },
     {
         "station": "Atlantsolía",
         "address": "Kópavogsbraut",
-        "bensin_price": "241.10",
-        "disel_price": "305.10",
+        "bensinPrice": "232.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaKópavogsbraut"
     },
     {
         "station": "Atlantsolía",
         "address": "Skúlagata",
-        "bensin_price": "241.10",
-        "disel_price": "305.10",
+        "bensinPrice": "232.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaSkúlagata"
     },
     {
         "station": "Atlantsolía",
         "address": "Sprengisandur",
-        "bensin_price": "241.10",
-        "disel_price": "305.10",
+        "bensinPrice": "232.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaSprengisandur"
     },
     {
         "station": "Atlantsolía",
         "address": "Öskjuhlíð",
-        "bensin_price": "241.10",
-        "disel_price": "305.10",
+        "bensinPrice": "232.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaÖskjuhlíð"
     },
     {
         "station": "ÓB",
-        "address": "Arnarsmári",
-        "bensin_price": "241.20",
-        "disel_price": "305.20",
-        "id": "ÓBArnarsmári"
-    },
-    {
-        "station": "ÓB",
-        "address": "Bæjarlind",
-        "bensin_price": "241.20",
-        "disel_price": "305.20",
-        "id": "ÓBBæjarlind"
-    },
-    {
-        "station": "ÓB",
         "address": "Fjarðarkaup",
-        "bensin_price": "241.20",
-        "disel_price": "305.20",
+        "bensinPrice": "232.20",
+        "dieselPrice": null,
         "id": "ÓBFjarðarkaup"
     },
     {
         "station": "ÓB",
         "address": "Hamraborg",
-        "bensin_price": "241.20",
-        "disel_price": "305.20",
+        "bensinPrice": "232.20",
+        "dieselPrice": null,
         "id": "ÓBHamraborg"
     },
     {
         "station": "ÓB",
         "address": "Klöpp",
-        "bensin_price": "241.20",
-        "disel_price": "305.20",
+        "bensinPrice": "232.20",
+        "dieselPrice": null,
         "id": "ÓBKlöpp"
+    },
+    {
+        "station": "ÓB",
+        "address": "Arnarsmári",
+        "bensinPrice": "232.20",
+        "dieselPrice": null,
+        "id": "ÓBArnarsmári"
+    },
+    {
+        "station": "ÓB",
+        "address": "Bæjarlind",
+        "bensinPrice": "232.20",
+        "dieselPrice": null,
+        "id": "ÓBBæjarlind"
     },
     {
         "station": "Orkan",
         "address": "Birkimelur",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanBirkimelur"
     },
     {
         "station": "Orkan",
         "address": "Eiðistorg",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanEiðistorg"
     },
     {
         "station": "Orkan",
         "address": "Fellsmúli",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanFellsmúli"
     },
     {
         "station": "Orkan",
         "address": "Garðabær",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanGarðabær"
     },
     {
         "station": "Orkan",
         "address": "Gylfaflöt",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanGylfaflöt"
     },
     {
         "station": "Orkan",
         "address": "Hagasmári",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanHagasmári"
     },
     {
         "station": "Orkan",
         "address": "Hraunbær",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanHraunbær"
     },
     {
         "station": "Orkan",
         "address": "Hæðarsmári",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanHæðarsmári"
     },
     {
         "station": "Orkan",
         "address": "Klettagarðar",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanKlettagarðar"
     },
     {
         "station": "Orkan",
         "address": "Kænan",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanKænan"
     },
     {
         "station": "Orkan",
         "address": "Lambhagavegur",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanLambhagavegur"
     },
     {
         "station": "Orkan",
         "address": "Laugavegur",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanLaugavegur"
     },
     {
         "station": "Orkan",
         "address": "Miklabraut, norður",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanMiklabraut, norður"
     },
     {
         "station": "Orkan",
         "address": "Miklabraut, suður",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanMiklabraut, suður"
     },
     {
         "station": "Orkan",
         "address": "Skemmuvegur",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanSkemmuvegur"
     },
     {
         "station": "Orkan",
         "address": "Spöngin",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanSpöngin"
     },
     {
         "station": "Orkan",
         "address": "Stekkjarbakki",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanStekkjarbakki"
     },
     {
         "station": "Orkan",
         "address": "Suðurströnd",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanSuðurströnd"
     },
     {
         "station": "Orkan",
         "address": "Vatnagarðar",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanVatnagarðar"
     },
     {
         "station": "Orkan",
         "address": "Vesturlandsvegur",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanVesturlandsvegur"
-    },
-    {
-        "station": "ÓB",
-        "address": "Barðastaðir",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
-        "id": "ÓBBarðastaðir"
-    },
-    {
-        "station": "ÓB",
-        "address": "Bíldshöfði",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
-        "id": "ÓBBíldshöfði"
-    },
-    {
-        "station": "ÓB",
-        "address": "Melabraut, Hafnarfirði",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
-        "id": "ÓBMelabraut, Hafnarfirði"
-    },
-    {
-        "station": "ÓB",
-        "address": "Suðurhella",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
-        "id": "ÓBSuðurhella"
     },
     {
         "station": "Atlantsolía",
         "address": "Bíldshöfði",
-        "bensin_price": "270.10",
-        "disel_price": "326.80",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaBíldshöfði"
     },
     {
         "station": "Atlantsolía",
         "address": "Háaleitisbraut",
-        "bensin_price": "270.10",
-        "disel_price": "326.80",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaHáaleitisbraut"
     },
     {
         "station": "Atlantsolía",
         "address": "Hafnarfjarðarhöfn",
-        "bensin_price": "270.10",
-        "disel_price": "326.80",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaHafnarfjarðarhöfn"
     },
     {
         "station": "Atlantsolía",
         "address": "Kirkjustétt",
-        "bensin_price": "270.10",
-        "disel_price": "326.80",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaKirkjustétt"
     },
     {
         "station": "Atlantsolía",
         "address": "Kjalarnes",
-        "bensin_price": "270.10",
-        "disel_price": "326.80",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaKjalarnes"
     },
     {
         "station": "Atlantsolía",
         "address": "Mosfellsbær",
-        "bensin_price": "270.10",
-        "disel_price": "326.80",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaMosfellsbær"
     },
     {
         "station": "Atlantsolía",
         "address": "Skeifan",
-        "bensin_price": "270.10",
-        "disel_price": "326.80",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaSkeifan"
     },
     {
         "station": "Atlantsolía",
         "address": "Skemmuvegur",
-        "bensin_price": "270.10",
-        "disel_price": "326.80",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaSkemmuvegur"
     },
     {
         "station": "Atlantsolía",
         "address": "Starengi",
-        "bensin_price": "270.10",
-        "disel_price": "326.80",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaStarengi"
+    },
+    {
+        "station": "ÓB",
+        "address": "Bíldshöfði",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
+        "id": "ÓBBíldshöfði"
+    },
+    {
+        "station": "ÓB",
+        "address": "Melabraut, Hafnarfirði",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
+        "id": "ÓBMelabraut, Hafnarfirði"
+    },
+    {
+        "station": "ÓB",
+        "address": "Suðurhella",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
+        "id": "ÓBSuðurhella"
+    },
+    {
+        "station": "ÓB",
+        "address": "Barðastaðir",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
+        "id": "ÓBBarðastaðir"
     },
     {
         "station": "Olís",
         "address": "Álfheimar",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "262.10",
+        "dieselPrice": null,
         "id": "OlísÁlfheimar"
     },
     {
         "station": "Olís",
         "address": "Ánanaust",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "262.10",
+        "dieselPrice": null,
         "id": "OlísÁnanaust"
     },
     {
         "station": "Olís",
         "address": "Garðabær",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "262.10",
+        "dieselPrice": null,
         "id": "OlísGarðabær"
     },
     {
         "station": "Olís",
         "address": "Gullinbrú",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "262.10",
+        "dieselPrice": null,
         "id": "OlísGullinbrú"
     },
     {
         "station": "Olís",
         "address": "Mjódd",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "262.10",
+        "dieselPrice": null,
         "id": "OlísMjódd"
     },
     {
         "station": "Olís",
         "address": "Mosfellsbær, Langitangi",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "262.10",
+        "dieselPrice": null,
         "id": "OlísMosfellsbær, Langitangi"
     },
     {
         "station": "Olís",
         "address": "Norðlingaholt",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "262.10",
+        "dieselPrice": null,
         "id": "OlísNorðlingaholt"
     },
     {
         "station": "Olís",
         "address": "Sæbraut",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "262.10",
+        "dieselPrice": null,
         "id": "OlísSæbraut"
     },
     {
         "station": "Orkan",
         "address": "Njarðvík",
-        "bensin_price": "260.00",
-        "disel_price": "315.00",
+        "bensinPrice": "251.00",
+        "dieselPrice": null,
         "id": "OrkanNjarðvík"
-    },
-    {
-        "station": "ÓB",
-        "address": "Keflavík, Básinn",
-        "bensin_price": "260.10",
-        "disel_price": "316.20",
-        "id": "ÓBKeflavík, Básinn"
     },
     {
         "station": "Atlantsolía",
         "address": "Njarðvík",
-        "bensin_price": "260.10",
-        "disel_price": "316.30",
+        "bensinPrice": "251.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaNjarðvík"
     },
     {
         "station": "ÓB",
+        "address": "Keflavík, Básinn",
+        "bensinPrice": "251.10",
+        "dieselPrice": null,
+        "id": "ÓBKeflavík, Básinn"
+    },
+    {
+        "station": "ÓB",
         "address": "Njarðvík",
-        "bensin_price": "263.10",
-        "disel_price": "319.70",
+        "bensinPrice": "254.10",
+        "dieselPrice": null,
         "id": "ÓBNjarðvík"
     },
     {
         "station": "Orkan",
         "address": "Grindavík",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanGrindavík"
     },
     {
         "station": "Orkan",
         "address": "Keflavíkurflugvöllur",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanKeflavíkurflugvöllur"
     },
     {
         "station": "Orkan",
         "address": "Sandgerði",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanSandgerði"
+    },
+    {
+        "station": "Atlantsolía",
+        "address": "Stapabraut",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
+        "id": "AtlantsolíaStapabraut"
     },
     {
         "station": "ÓB",
         "address": "Grindavík",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBGrindavík"
     },
     {
         "station": "ÓB",
         "address": "Keflavík, Aðalgötu",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBKeflavík, Aðalgötu"
     },
     {
         "station": "ÓB",
         "address": "Keflavíkurflugvöllur",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBKeflavíkurflugvöllur"
-    },
-    {
-        "station": "Atlantsolía",
-        "address": "Stapabraut",
-        "bensin_price": "270.10",
-        "disel_price": "326.80",
-        "id": "AtlantsolíaStapabraut"
     },
     {
         "station": "Orkan",
         "address": "Selfoss",
-        "bensin_price": "241.00",
-        "disel_price": "305.00",
+        "bensinPrice": "232.00",
+        "dieselPrice": null,
         "id": "OrkanSelfoss"
     },
     {
         "station": "Atlantsolía",
         "address": "Selfoss",
-        "bensin_price": "241.10",
-        "disel_price": "305.10",
+        "bensinPrice": "232.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaSelfoss"
     },
     {
         "station": "ÓB",
         "address": "Selfoss",
-        "bensin_price": "241.20",
-        "disel_price": "305.20",
+        "bensinPrice": "232.20",
+        "dieselPrice": null,
         "id": "ÓBSelfoss"
     },
     {
         "station": "Orkan",
         "address": "Hveragerði",
-        "bensin_price": "266.80",
-        "disel_price": "324.00",
+        "bensinPrice": "258.80",
+        "dieselPrice": null,
         "id": "OrkanHveragerði"
     },
     {
         "station": "Orkan",
         "address": "Hveragerði, Sunnumörk",
-        "bensin_price": "266.80",
-        "disel_price": "324.00",
+        "bensinPrice": "258.80",
+        "dieselPrice": null,
         "id": "OrkanHveragerði, Sunnumörk"
     },
     {
         "station": "Orkan",
         "address": "Freysnes",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanFreysnes"
     },
     {
         "station": "Orkan",
         "address": "Hella",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanHella"
     },
     {
         "station": "Orkan",
         "address": "Hvolsvöllur",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanHvolsvöllur"
     },
     {
         "station": "Orkan",
         "address": "Stokkseyri",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanStokkseyri"
     },
     {
         "station": "Orkan",
         "address": "Vestmannaeyjar",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanVestmannaeyjar"
     },
     {
         "station": "Orkan",
         "address": "Vík í Mýrdal",
-        "bensin_price": "270.00",
-        "disel_price": "324.00",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanVík í Mýrdal"
     },
     {
         "station": "Orkan",
         "address": "Þorlákshöfn",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanÞorlákshöfn"
+    },
+    {
+        "station": "Atlantsolía",
+        "address": "Hveragerði",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
+        "id": "AtlantsolíaHveragerði"
     },
     {
         "station": "ÓB",
         "address": "Eyrarbakki",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBEyrarbakki"
     },
     {
         "station": "ÓB",
         "address": "Kirkjubæjarklaustur",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBKirkjubæjarklaustur"
     },
     {
         "station": "ÓB",
         "address": "Landvegamót",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBLandvegamót"
     },
     {
         "station": "ÓB",
         "address": "Minni Borg",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBMinni Borg"
     },
     {
         "station": "ÓB",
         "address": "Vestmannaeyjar",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBVestmannaeyjar"
     },
     {
         "station": "ÓB",
         "address": "Vík",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBVík"
     },
     {
         "station": "ÓB",
         "address": "Þorlákshöfn",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBÞorlákshöfn"
-    },
-    {
-        "station": "Atlantsolía",
-        "address": "Hveragerði",
-        "bensin_price": "270.10",
-        "disel_price": "326.80",
-        "id": "AtlantsolíaHveragerði"
     },
     {
         "station": "Olís",
         "address": "Hella",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "262.10",
+        "dieselPrice": null,
         "id": "OlísHella"
     },
     {
         "station": "Olís",
         "address": "Hornafjörður",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "262.10",
+        "dieselPrice": null,
         "id": "OlísHornafjörður"
     },
     {
         "station": "Olís",
         "address": "Hrauneyjar",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "262.10",
+        "dieselPrice": null,
         "id": "OlísHrauneyjar"
     },
     {
         "station": "Olís",
         "address": "Selfoss",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "262.10",
+        "dieselPrice": null,
         "id": "OlísSelfoss"
     },
     {
         "station": "Orkan",
         "address": "Egilsstaðir, Fagradalsbraut",
-        "bensin_price": "268.30",
-        "disel_price": "322.90",
+        "bensinPrice": "259.30",
+        "dieselPrice": null,
         "id": "OrkanEgilsstaðir, Fagradalsbraut"
     },
     {
         "station": "Orkan",
         "address": "Egilsstaðir, Miðvangur",
-        "bensin_price": "268.30",
-        "disel_price": "322.90",
+        "bensinPrice": "259.30",
+        "dieselPrice": null,
         "id": "OrkanEgilsstaðir, Miðvangur"
     },
     {
         "station": "Atlantsolía",
         "address": "Egilsstaðir",
-        "bensin_price": "268.40",
-        "disel_price": "323.00",
+        "bensinPrice": "259.40",
+        "dieselPrice": null,
         "id": "AtlantsolíaEgilsstaðir"
     },
     {
         "station": "ÓB",
         "address": "Fellabær",
-        "bensin_price": "270.00",
-        "disel_price": "326.70",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "ÓBFellabær"
     },
     {
         "station": "Orkan",
         "address": "Eskifjörður",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanEskifjörður"
     },
     {
         "station": "Orkan",
         "address": "Fáskrúðsfjörður",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanFáskrúðsfjörður"
     },
     {
         "station": "Orkan",
         "address": "Hallormsstaður",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanHallormsstaður"
     },
     {
         "station": "Orkan",
         "address": "Neskaupstaður",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanNeskaupstaður"
     },
     {
         "station": "Orkan",
         "address": "Reyðarfjörður",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanReyðarfjörður"
     },
     {
         "station": "Orkan",
         "address": "Seyðisfjörður",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanSeyðisfjörður"
     },
     {
         "station": "Orkan",
         "address": "Skjöldólfsstaðir",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanSkjöldólfsstaðir"
-    },
-    {
-        "station": "ÓB",
-        "address": "Neskaupstaður",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
-        "id": "ÓBNeskaupstaður"
-    },
-    {
-        "station": "ÓB",
-        "address": "Reyðarfjörður",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
-        "id": "ÓBReyðarfjörður"
     },
     {
         "station": "Olís",
         "address": "Neskaupstaður",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "OlísNeskaupstaður"
     },
     {
         "station": "Olís",
         "address": "Reyðarfjörður",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "OlísReyðarfjörður"
+    },
+    {
+        "station": "ÓB",
+        "address": "Neskaupstaður",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
+        "id": "ÓBNeskaupstaður"
+    },
+    {
+        "station": "ÓB",
+        "address": "Reyðarfjörður",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
+        "id": "ÓBReyðarfjörður"
     },
     {
         "station": "Orkan",
         "address": "Akureyri, Furuvellir",
-        "bensin_price": "241.00",
-        "disel_price": "305.00",
+        "bensinPrice": "232.00",
+        "dieselPrice": null,
         "id": "OrkanAkureyri, Furuvellir"
     },
     {
         "station": "Orkan",
         "address": "Akureyri, Hörgárbraut",
-        "bensin_price": "241.00",
-        "disel_price": "305.00",
+        "bensinPrice": "232.00",
+        "dieselPrice": null,
         "id": "OrkanAkureyri, Hörgárbraut"
     },
     {
         "station": "Orkan",
         "address": "Akureyri, Mýrarvegur",
-        "bensin_price": "241.00",
-        "disel_price": "305.00",
+        "bensinPrice": "232.00",
+        "dieselPrice": null,
         "id": "OrkanAkureyri, Mýrarvegur"
     },
     {
         "station": "Atlantsolía",
         "address": "Akureyri",
-        "bensin_price": "241.10",
-        "disel_price": "305.10",
+        "bensinPrice": "232.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaAkureyri"
     },
     {
         "station": "Atlantsolía",
         "address": "Akureyri, Glerártorg",
-        "bensin_price": "241.10",
-        "disel_price": "305.10",
+        "bensinPrice": "232.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaAkureyri, Glerártorg"
     },
     {
         "station": "ÓB",
         "address": "Hlíðarbraut, Akureyri",
-        "bensin_price": "241.20",
-        "disel_price": "305.20",
+        "bensinPrice": "232.20",
+        "dieselPrice": null,
         "id": "ÓBHlíðarbraut, Akureyri"
     },
     {
         "station": "ÓB",
         "address": "Laugarbakki",
-        "bensin_price": "241.20",
-        "disel_price": "305.20",
+        "bensinPrice": "232.20",
+        "dieselPrice": null,
         "id": "ÓBLaugarbakki"
     },
     {
         "station": "Olís",
         "address": "Akureyri",
-        "bensin_price": "262.20",
-        "disel_price": "321.20",
+        "bensinPrice": "253.20",
+        "dieselPrice": null,
         "id": "OlísAkureyri"
     },
     {
         "station": "ÓB",
         "address": "Sjafnargötu, Akureyri",
-        "bensin_price": "265.30",
-        "disel_price": "321.70",
+        "bensinPrice": "256.30",
+        "dieselPrice": null,
         "id": "ÓBSjafnargötu, Akureyri"
     },
     {
         "station": "Orkan",
-        "address": "Húsavík",
-        "bensin_price": "269.00",
-        "disel_price": "325.10",
-        "id": "OrkanHúsavík"
-    },
-    {
-        "station": "Orkan",
         "address": "Árskógssandur",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanÁrskógssandur"
     },
     {
         "station": "Orkan",
+        "address": "Húsavík",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
+        "id": "OrkanHúsavík"
+    },
+    {
+        "station": "Orkan",
         "address": "Hvammstangi",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanHvammstangi"
     },
     {
         "station": "Orkan",
         "address": "Mývatn",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanMývatn"
     },
     {
         "station": "Orkan",
         "address": "Möðrudalur",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanMöðrudalur"
     },
     {
         "station": "Orkan",
         "address": "Sauðárkrókur",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanSauðárkrókur"
+    },
+    {
+        "station": "Olís",
+        "address": "Húsavík",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
+        "id": "OlísHúsavík"
     },
     {
         "station": "ÓB",
         "address": "Blönduós",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBBlönduós"
     },
     {
         "station": "ÓB",
         "address": "Dalvík",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBDalvík"
     },
     {
         "station": "ÓB",
         "address": "Húsavík",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBHúsavík"
     },
     {
         "station": "ÓB",
         "address": "Kjarnagötu, Akureyri",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBKjarnagötu, Akureyri"
     },
     {
         "station": "ÓB",
         "address": "Ólafsfjörður",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBÓlafsfjörður"
     },
     {
         "station": "ÓB",
         "address": "Sauðárkrókur",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBSauðárkrókur"
     },
     {
         "station": "ÓB",
         "address": "Skagaströnd",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBSkagaströnd"
     },
     {
         "station": "ÓB",
         "address": "Varmahlíð",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBVarmahlíð"
     },
     {
         "station": "Olís",
-        "address": "Húsavík",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
-        "id": "OlísHúsavík"
-    },
-    {
-        "station": "Olís",
         "address": "Siglufjörður",
-        "bensin_price": "271.10",
-        "disel_price": "327.80",
+        "bensinPrice": "262.10",
+        "dieselPrice": null,
         "id": "OlísSiglufjörður"
-    },
-    {
-        "station": "ÓB",
-        "address": "Ketilás í Fljótum",
-        "bensin_price": null,
-        "disel_price": "326.70",
-        "id": "ÓBKetilás í Fljótum"
     },
     {
         "station": "Orkan",
         "address": "Ísafjörður",
-        "bensin_price": "266.80",
-        "disel_price": "323.60",
+        "bensinPrice": "258.80",
+        "dieselPrice": null,
         "id": "OrkanÍsafjörður"
     },
     {
         "station": "ÓB",
         "address": "Ísafjörður",
-        "bensin_price": "268.20",
-        "disel_price": "323.70",
+        "bensinPrice": "259.20",
+        "dieselPrice": null,
         "id": "ÓBÍsafjörður"
     },
     {
         "station": "Orkan",
         "address": "Bíldudalur",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanBíldudalur"
     },
     {
         "station": "Orkan",
         "address": "Bolungarvík",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanBolungarvík"
     },
     {
         "station": "Orkan",
         "address": "Súðavík",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanSúðavík"
     },
     {
         "station": "ÓB",
         "address": "Bolungarvík",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBBolungarvík"
     },
     {
         "station": "ÓB",
         "address": "Hólmavík",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBHólmavík"
     },
     {
         "station": "Orkan",
         "address": "Borgarnes",
-        "bensin_price": "241.00",
-        "disel_price": "305.00",
+        "bensinPrice": "232.00",
+        "dieselPrice": null,
         "id": "OrkanBorgarnes"
     },
     {
         "station": "Atlantsolía",
         "address": "Borgarnes",
-        "bensin_price": "241.10",
-        "disel_price": "305.10",
+        "bensinPrice": "232.10",
+        "dieselPrice": null,
         "id": "AtlantsolíaBorgarnes"
     },
     {
         "station": "ÓB",
         "address": "Borgarnes",
-        "bensin_price": "241.20",
-        "disel_price": "305.20",
+        "bensinPrice": "232.20",
+        "dieselPrice": null,
         "id": "ÓBBorgarnes"
     },
     {
         "station": "Orkan",
         "address": "Stykkishólmur",
-        "bensin_price": "257.60",
-        "disel_price": "317.30",
+        "bensinPrice": "248.60",
+        "dieselPrice": null,
         "id": "OrkanStykkishólmur"
     },
     {
         "station": "Atlantsolía",
         "address": "Stykkishólmur",
-        "bensin_price": "257.70",
-        "disel_price": "317.40",
+        "bensinPrice": "248.70",
+        "dieselPrice": null,
         "id": "AtlantsolíaStykkishólmur"
     },
     {
         "station": "ÓB",
         "address": "Stykkishólmur",
-        "bensin_price": "259.00",
-        "disel_price": "318.30",
+        "bensinPrice": "250.00",
+        "dieselPrice": null,
         "id": "ÓBStykkishólmur"
     },
     {
         "station": "Olís",
         "address": "Borgarnes",
-        "bensin_price": "267.80",
-        "disel_price": "320.30",
+        "bensinPrice": "258.80",
+        "dieselPrice": null,
         "id": "OlísBorgarnes"
     },
     {
         "station": "Orkan",
         "address": "Akranes, Skagabraut",
-        "bensin_price": "269.00",
-        "disel_price": "321.70",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanAkranes, Skagabraut"
     },
     {
         "station": "Orkan",
         "address": "Akranes, Smiðjuvöllum",
-        "bensin_price": "269.00",
-        "disel_price": "321.70",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanAkranes, Smiðjuvöllum"
     },
     {
         "station": "Orkan",
         "address": "Baula",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanBaula"
     },
     {
         "station": "Orkan",
         "address": "Grundarfjörður",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanGrundarfjörður"
     },
     {
         "station": "Orkan",
         "address": "Hreðavatnsskáli",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanHreðavatnsskáli"
     },
     {
         "station": "Orkan",
         "address": "Húsafell",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanHúsafell"
     },
     {
         "station": "Orkan",
         "address": "Ólafsvík",
-        "bensin_price": "270.00",
-        "disel_price": "326.60",
+        "bensinPrice": "261.00",
+        "dieselPrice": null,
         "id": "OrkanÓlafsvík"
+    },
+    {
+        "station": "Olís",
+        "address": "Akranes, Esjubraut",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
+        "id": "OlísAkranes, Esjubraut"
     },
     {
         "station": "ÓB",
         "address": "Akranes, Esjubraut",
-        "bensin_price": "270.10",
-        "disel_price": "323.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBAkranes, Esjubraut"
     },
     {
         "station": "ÓB",
         "address": "Akranes, Suðurgötu",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBAkranes, Suðurgötu"
     },
     {
         "station": "ÓB",
         "address": "Arnarstapi",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBArnarstapi"
     },
     {
         "station": "ÓB",
         "address": "Búðardalur",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBBúðardalur"
     },
     {
         "station": "ÓB",
         "address": "Ferstikla",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBFerstikla"
     },
     {
         "station": "ÓB",
         "address": "Grundartangi",
-        "bensin_price": "270.10",
-        "disel_price": "326.70",
+        "bensinPrice": "261.10",
+        "dieselPrice": null,
         "id": "ÓBGrundartangi"
     },
     {
-        "station": "Olís",
-        "address": "Akranes, Esjubraut",
-        "bensin_price": "271.10",
-        "disel_price": "324.90",
-        "id": "OlísAkranes, Esjubraut"
+        "station": "N1",
+        "address": "Fiskislóð",
+        "bensinPrice": 232.6,
+        "dieselPrice": 301.9,
+        "id": "N1Fiskislóð"
+    },
+    {
+        "station": "N1",
+        "address": "Norðlingaholt",
+        "bensinPrice": 232.6,
+        "dieselPrice": 301.9,
+        "id": "N1Norðlingaholt"
+    },
+    {
+        "station": "N1",
+        "address": "Norðurhella",
+        "bensinPrice": 232.6,
+        "dieselPrice": 301.9,
+        "id": "N1Norðurhella"
+    },
+    {
+        "station": "N1",
+        "address": "Reykjavíkurvegur",
+        "bensinPrice": 232.6,
+        "dieselPrice": 301.9,
+        "id": "N1Reykjavíkurvegur"
+    },
+    {
+        "station": "N1",
+        "address": "Skógarlind",
+        "bensinPrice": 232.6,
+        "dieselPrice": 301.9,
+        "id": "N1Skógarlind"
+    },
+    {
+        "station": "N1",
+        "address": "Tryggvabraut Akureyri",
+        "bensinPrice": 232.6,
+        "dieselPrice": 301.9,
+        "id": "N1TryggvabrautAkureyri"
+    },
+    {
+        "station": "N1",
+        "address": "Borgarnes",
+        "bensinPrice": 248.8,
+        "dieselPrice": 315.6,
+        "id": "N1Borgarnes"
+    },
+    {
+        "station": "N1",
+        "address": "Hörgárbraut Akureyri",
+        "bensinPrice": 255.5,
+        "dieselPrice": 316.7,
+        "id": "N1HörgárbrautAkureyri"
+    },
+    {
+        "station": "N1",
+        "address": "Hveragerði",
+        "bensinPrice": 258.9,
+        "dieselPrice": 320.1,
+        "id": "N1Hveragerði"
+    },
+    {
+        "station": "N1",
+        "address": "Ísafjörður",
+        "bensinPrice": 258.9,
+        "dieselPrice": 321.2,
+        "id": "N1Ísafjörður"
+    },
+    {
+        "station": "N1",
+        "address": "Húsavík",
+        "bensinPrice": 261.1,
+        "dieselPrice": 321.2,
+        "id": "N1Húsavík"
+    },
+    {
+        "station": "N1",
+        "address": "Skútan Akranes",
+        "bensinPrice": 261.1,
+        "dieselPrice": 324.5,
+        "id": "N1SkútanAkranes"
+    },
+    {
+        "station": "N1",
+        "address": "Árnes",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Árnes"
+    },
+    {
+        "station": "N1",
+        "address": "Ártúnshöfði",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Ártúnshöfði"
+    },
+    {
+        "station": "N1",
+        "address": "Ásbyrgi",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Ásbyrgi"
+    },
+    {
+        "station": "N1",
+        "address": "Ásvellir",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Ásvellir"
+    },
+    {
+        "station": "N1",
+        "address": "Bakkafjörður",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Bakkafjörður"
+    },
+    {
+        "station": "N1",
+        "address": "Bíldshöfði",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Bíldshöfði"
+    },
+    {
+        "station": "N1",
+        "address": "Bjarkalundur",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Bjarkalundur"
+    },
+    {
+        "station": "N1",
+        "address": "Bjarkarholt",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Bjarkarholt"
+    },
+    {
+        "station": "N1",
+        "address": "Blönduós",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Blönduós"
+    },
+    {
+        "station": "N1",
+        "address": "Borgarfjörður Eystri",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1BorgarfjörðurEystri"
+    },
+    {
+        "station": "N1",
+        "address": "Borgartún",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Borgartún"
+    },
+    {
+        "station": "N1",
+        "address": "Brautarhóll",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Brautarhóll"
+    },
+    {
+        "station": "N1",
+        "address": "Breiðablik",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Breiðablik"
+    },
+    {
+        "station": "N1",
+        "address": "Breiðdalsvík",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Breiðdalsvík"
+    },
+    {
+        "station": "N1",
+        "address": "Búðardalur",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Búðardalur"
+    },
+    {
+        "station": "N1",
+        "address": "Dalvík",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Dalvík"
+    },
+    {
+        "station": "N1",
+        "address": "Djúpivogur",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Djúpivogur"
+    },
+    {
+        "station": "N1",
+        "address": "Drangsnes",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Drangsnes"
+    },
+    {
+        "station": "N1",
+        "address": "Egilsstaðir",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Egilsstaðir"
+    },
+    {
+        "station": "N1",
+        "address": "Elínarvegur",
+        "bensinPrice": 263.4,
+        "dieselPrice": 317.8,
+        "id": "N1Elínarvegur"
+    },
+    {
+        "station": "N1",
+        "address": "Eskifjörður",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Eskifjörður"
+    },
+    {
+        "station": "N1",
+        "address": "Fagurhólsmýri",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Fagurhólsmýri"
+    },
+    {
+        "station": "N1",
+        "address": "Flateyri",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Flateyri"
+    },
+    {
+        "station": "N1",
+        "address": "Flókalundur",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Flókalundur"
+    },
+    {
+        "station": "N1",
+        "address": "Flúðir",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Flúðir"
+    },
+    {
+        "station": "N1",
+        "address": "Flugvellir",
+        "bensinPrice": 263.4,
+        "dieselPrice": 311.1,
+        "id": "N1Flugvellir"
+    },
+    {
+        "station": "N1",
+        "address": "Fosshóll",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Fosshóll"
+    },
+    {
+        "station": "N1",
+        "address": "Fossvogur",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Fossvogur"
+    },
+    {
+        "station": "N1",
+        "address": "Gagnvegur",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Gagnvegur"
+    },
+    {
+        "station": "N1",
+        "address": "Garður",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Garður"
+    },
+    {
+        "station": "N1",
+        "address": "Geysir",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Geysir"
+    },
+    {
+        "station": "N1",
+        "address": "Grenivík",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Grenivík"
+    },
+    {
+        "station": "N1",
+        "address": "Grundarfjörður",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Grundarfjörður"
+    },
+    {
+        "station": "N1",
+        "address": "Hafnargata Reykjanesbær",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1HafnargataReykjanesbær"
+    },
+    {
+        "station": "N1",
+        "address": "Hellissandur",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Hellissandur"
+    },
+    {
+        "station": "N1",
+        "address": "Höfn",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Höfn"
+    },
+    {
+        "station": "N1",
+        "address": "Hofsós",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Hofsós"
+    },
+    {
+        "station": "N1",
+        "address": "Hólmavík",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Hólmavík"
+    },
+    {
+        "station": "N1",
+        "address": "Hringbraut",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Hringbraut"
+    },
+    {
+        "station": "N1",
+        "address": "Hvolsvöllur",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Hvolsvöllur"
+    },
+    {
+        "station": "N1",
+        "address": "Kirkjubæjarklaustur",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Kirkjubæjarklaustur"
+    },
+    {
+        "station": "N1",
+        "address": "Kópasker",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Kópasker"
+    },
+    {
+        "station": "N1",
+        "address": "Lækjargata",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Lækjargata"
+    },
+    {
+        "station": "N1",
+        "address": "Laugar",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Laugar"
+    },
+    {
+        "station": "N1",
+        "address": "Laugarvatn",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Laugarvatn"
+    },
+    {
+        "station": "N1",
+        "address": "Leiruvegur Akureyri",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1LeiruvegurAkureyri"
+    },
+    {
+        "station": "N1",
+        "address": "Norðurfjörður",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Norðurfjörður"
+    },
+    {
+        "station": "N1",
+        "address": "Ólafsvík",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Ólafsvík"
+    },
+    {
+        "station": "N1",
+        "address": "Patreksfjörður",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Patreksfjörður"
+    },
+    {
+        "station": "N1",
+        "address": "Raufarhöfn",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Raufarhöfn"
+    },
+    {
+        "station": "N1",
+        "address": "Reyðarfjörður",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Reyðarfjörður"
+    },
+    {
+        "station": "N1",
+        "address": "Reykhólar",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Reykhólar"
+    },
+    {
+        "station": "N1",
+        "address": "Reykholt",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Reykholt"
+    },
+    {
+        "station": "N1",
+        "address": "Reykjarfjörður",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Reykjarfjörður"
+    },
+    {
+        "station": "N1",
+        "address": "Sandgerði",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Sandgerði"
+    },
+    {
+        "station": "N1",
+        "address": "Sauðárkrókur",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Sauðárkrókur"
+    },
+    {
+        "station": "N1",
+        "address": "Selfoss",
+        "bensinPrice": 263.4,
+        "dieselPrice": 318.9,
+        "id": "N1Selfoss"
+    },
+    {
+        "station": "N1",
+        "address": "Staðarskáli",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Staðarskáli"
+    },
+    {
+        "station": "N1",
+        "address": "Stöðvarfjörður",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Stöðvarfjörður"
+    },
+    {
+        "station": "N1",
+        "address": "Stórihjalli",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Stórihjalli"
+    },
+    {
+        "station": "N1",
+        "address": "Tálknafjörður",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Tálknafjörður"
+    },
+    {
+        "station": "N1",
+        "address": "Vestmannaeyjar",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Vestmannaeyjar"
+    },
+    {
+        "station": "N1",
+        "address": "Víðihlíð",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Víðihlíð"
+    },
+    {
+        "station": "N1",
+        "address": "Vík í Mýrdal",
+        "bensinPrice": 263.4,
+        "dieselPrice": 320.1,
+        "id": "N1VíkíMýrdal"
+    },
+    {
+        "station": "N1",
+        "address": "Vogar",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Vogar"
+    },
+    {
+        "station": "N1",
+        "address": "Vopnafjörður",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Vopnafjörður"
+    },
+    {
+        "station": "N1",
+        "address": "Þingeyri",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Þingeyri"
+    },
+    {
+        "station": "N1",
+        "address": "Þórshöfn",
+        "bensinPrice": 263.4,
+        "dieselPrice": 324.5,
+        "id": "N1Þórshöfn"
     }
 ]
